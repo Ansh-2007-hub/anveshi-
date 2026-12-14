@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/banner.svg" alt="Anveshi banner" width="100%" />
+  <img src=".github/assets/banner.png" alt="Anveshi banner" width="100%" />
 </div>
 
 <h1 align="center">Anveshi</h1>
